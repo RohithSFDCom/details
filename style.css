@@ -91,3 +91,80 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
     html { scroll-behavior: auto; }
     .fade-in { animation: none; }
 }
+
+/* Enhanced portfolio highlights and credential cards */
+body {
+    background: radial-gradient(ellipse at 72% 4%, rgba(0,161,224,.14), transparent 38rem),
+                linear-gradient(180deg, #0d1117, #0f2037 80%);
+}
+.hero {
+    padding: clamp(22px,3vw,44px);
+    border: 1px solid rgba(85,179,219,.24);
+    border-radius: 18px;
+    background: linear-gradient(125deg, rgba(15,37,60,.92), rgba(22,27,34,.8));
+    box-shadow: 0 18px 42px rgba(0,0,0,.17);
+}
+.hero-text p:not(.eyebrow):not(.specialties) { max-width: 62ch; color: #d3e1ec; }
+.hero-img { border-color: #49c5f4; box-shadow: 0 0 0 7px rgba(0,161,224,.08), 0 8px 38px rgba(0,0,0,.27); }
+.sidebar { box-shadow: 12px 0 40px rgba(0,0,0,.12); }
+.logo { letter-spacing: 2px; }
+.card, .timeline .exp { transition: border-color .2s, box-shadow .2s, transform .2s; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 10px 26px rgba(0,0,0,.22); }
+.metric { min-height: 114px; justify-content: center; }
+.metric-featured {
+    background: linear-gradient(135deg,#123b50,#10283d);
+    border: 1px solid #49c5f4;
+    border-left-width: 3px;
+}
+.metric-featured strong { color: #83e0ff; }
+.project-card h3 { color: #e8f5ff; }
+.project-card .period { color: var(--accent); }
+.cert-list {
+    grid-template-columns: repeat(auto-fit,minmax(min(100%,305px),1fr));
+    gap: 14px;
+}
+.cert-list .cert-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px 17px;
+    margin: 0;
+    border: 1px solid #304758;
+    min-width: 0;
+    min-height: 130px;
+    background: linear-gradient(145deg,#1c2937,#161b22);
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+    transition: border-color .2s, transform .2s;
+}
+.cert-list .cert-card::before { content: none; }
+.cert-list .cert-card:hover { border-color: #49c5f4; transform: translateY(-2px); }
+.cert-mark {
+    display: grid;
+    place-items: center;
+    flex: 0 0 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #153d59;
+    color: #8ed7ff;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -.5px;
+}
+.cert-mark.flosum { background: #174e40; color: #90e9b7; }
+.cert-mark.copado { background: #472d68; color: #e0c6ff; }
+.cert-mark.vlocity { background: #403550; color: #f1bce7; }
+.cert-info { min-width: 0; }
+.cert-info h3 { font-size: 16px; line-height: 1.4; margin: 0 0 4px; }
+.cert-issuer { color: #a7c8df; font-size: 13px; margin: 0 0 8px; line-height: 1.4; }
+.cert-meta { display: grid; gap: 3px; color: #b9c6d4; font-size: 12px; }
+.cert-meta code { color: #d8e7f2; font-size: 12px; overflow-wrap: anywhere; }
+.cert-subtitle { margin: 28px 0 12px; font-size: 17px; color: #d2e2ef; }
+@media (max-width: 650px) {
+    .hero { padding: 20px; }
+    .cert-list .cert-card { padding: 16px 12px; min-height: 0; }
+    .cert-mark { flex-basis: 42px; height: 42px; font-size: 17px; }
+    .metric { min-height: 106px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .card:hover, .cert-list .cert-card:hover { transform: none; }
+}
