@@ -1,278 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Rohith | Salesforce Developer Portfolio</title>
-    <link rel="stylesheet" href="style.css"/>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="Rohith Puchula, Senior Salesforce Developer in Toronto specializing in Apex, LWC, integrations, Financial Services Cloud, OmniStudio and DevOps.">
+ <title>Rohith Puchula | Senior Salesforce Developer</title>
+ <link rel="stylesheet" href="style.css">
+ <script src="script.js" defer></script>
 </head>
-
 <body>
-
-<!-- SIDEBAR -->
-<div class="sidebar">
-    <h2 class="logo">Rohith</h2>
-    <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Work</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#certs">Certs</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-</div>
-
-<!-- MAIN CONTENT -->
-<div class="main">
-
-    <!-- HERO -->
-    <section id="home" class="section hero fade-in">
-        <div class="hero-text">
-            <h1>Salesforce Developer</h1>
-            <h2>OmniStudio • Apex • LWC • Integrations</h2>
-            <p>
-                Senior Salesforce Developer with 8+ years of experience designing and delivering
-                scalable, secure CRM solutions across public sector, healthcare, and telecom,
-                including large programs for the Ontario Ministry of Health and Rogers.
-            </p>
-            <a href="#projects" class="btn">Explore My Work</a>
-        </div>
-
-        <div class="hero-img">
-            <img src="assets/img/rohith_linkedIn.jpeg"
-                 alt="Rohith Salesforce Developer" />
-        </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about" class="section fade-in">
-        <h2 class="section-title">About Me</h2>
-        <p>
-            I am a Salesforce Developer with deep hands-on experience in Apex, Lightning Web Components,
-            OmniStudio (Vlocity), integrations, and enterprise automation. I’ve worked extensively on
-            public sector solutions for the Ontario Ministry of Health, including COVAX,
-            CCM, and Long-Term Care, as well as high-volume CRM and billing integrations
-            at Rogers. I focus on building solutions that are robust, maintainable, and aligned to
-            governance, security, and ITIL/OPS standards.
-        </p>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills" class="section fade-in">
-        <h2 class="section-title">Technical Skills</h2>
-
-        <div class="cards">
-            <div class="card">
-                <span class="icon">⚡</span>
-                <strong>Core Salesforce</strong><br/>
-                Sales Cloud, Service Cloud, Experience Cloud, Public Sector Solutions, security model
-                (OWD, roles, profiles, permission sets, sharing rules).
-            </div>
-
-            <div class="card">
-                <span class="icon">💡</span>
-                <strong>Development</strong><br/>
-                Apex (triggers, batch, schedulable, queueable), LWC, Aura, Visualforce, SOQL/SOSL,
-                test-driven development and deployment-ready coverage.
-            </div>
-
-            <div class="card">
-                <span class="icon">🔷</span>
-                <strong>OmniStudio / Vlocity</strong><br/>
-                OmniScripts, Integration Procedures, DataRaptors, FlexCards, DataMappers, Vlocity to
-                OmniStudio Standard Runtime migration and troubleshooting.
-            </div>
-
-            <div class="card">
-                <span class="icon">🧩</span>
-                <strong>Integrations</strong><br/>
-                REST/SOAP APIs, Named Credentials, external services, JSON/XML, platform events,
-                downstream system integrations (billing, scheduling, data platforms).
-            </div>
-
-            <div class="card">
-                <span class="icon">⚙️</span>
-                <strong>Automation</strong><br/>
-                Record-triggered, scheduled and screen Flows, approval processes, complex business
-                rules, migration from Workflow/Process Builder to Flows.
-            </div>
-
-            <div class="card">
-                <span class="icon">🛠️</span>
-                <strong>DevOps & Tools</strong><br/>
-                GitHub, GitLab CI/CD, Copado, Salesforce CLI, Data Loader, Workbench, OwnBackup,
-                JIRA/Confluence, logging and performance analysis.
-            </div>
-
-            <div class="card">
-                <span class="icon">📊</span>
-                <strong>Data & Reporting</strong><br/>
-                Data modeling, large-volume processing (1M+ records), deduplication logic,
-                operational reports and dashboards.
-            </div>
-
-            <div class="card">
-                <span class="icon">✅</span>
-                <strong>Standards & Practices</strong><br/>
-                ITIL-aligned incident/change management, OPS I&amp;IT standards, secure coding,
-                peer reviews, documentation, and knowledge transfer.
-            </div>
-        </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="section bg fade-in">
-        <h2 class="section-title">Highlighted Work</h2>
-
-        <div class="cards">
-
-            <div class="card project-card">
-                <h3>OmniStudio Migration – Long-Term Care (Ministry of Health)</h3>
-                <p>
-                    Led a proof-of-concept and implementation effort to migrate OmniStudio components
-                    from Vlocity Managed Packages to OmniStudio Standard Runtime for Long-Term Care solutions.
-                    Built Apex utilities to scan and update references across OmniScripts, Integration Procedures,
-                    DataRaptors and FlexCards, and coordinated export/import and deployment across environments
-                    using GitLab pipelines.
-                </p>
-                <div class="tags">
-                    <span class="tag">OmniStudio</span>
-                    <span class="tag">Apex</span>
-                    <span class="tag">GitLab CI</span>
-                </div>
-            </div>
-
-            <div class="card project-card">
-                <h3>COVAX – Provincial Vaccine Management</h3>
-                <p>
-                    Contributed to the COVAX vaccination platform, building LWC components, Flows, and Apex logic
-                    to support clinic booking, inventory tracking, dose administration, and reporting at provincial scale.
-                    Worked with complex security and data-volume requirements while integrating with external systems.
-                </p>
-                <div class="tags">
-                    <span class="tag">LWC</span>
-                    <span class="tag">Flows</span>
-                    <span class="tag">REST APIs</span>
-                </div>
-            </div>
-
-            <div class="card project-card">
-                <h3>CCM – Case & Contact Management Enhancements</h3>
-                <p>
-                    Enhanced CCM capabilities by implementing new case workflows, contact handling logic,
-                    automation via Flows and Apex, and improving performance and maintainability in a
-                    high-volume public health context.
-                </p>
-                <div class="tags">
-                    <span class="tag">Service Cloud</span>
-                    <span class="tag">Apex</span>
-                    <span class="tag">Public Sector</span>
-                </div>
-            </div>
-
-            <div class="card project-card">
-                <h3>High-Volume Contact & Billing Automation – Rogers</h3>
-                <p>
-                    Designed and developed Batch Apex jobs and supporting logic to create, update and process
-                    over 1M+ Contact records and billing data, integrating with external systems and automating
-                    back-office operations using Salesforce CLI and CI/CD pipelines.
-                </p>
-                <div class="tags">
-                    <span class="tag">Batch Apex</span>
-                    <span class="tag">Data Migration</span>
-                    <span class="tag">Telecom</span>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="section fade-in">
-        <h2 class="section-title">Experience</h2>
-
-        <div class="timeline">
-
-            <div class="exp">
-                <h3>Senior Salesforce Developer – Ministry of Health (via Innovative Pioneers)</h3>
-                <p class="period">Toronto, ON &nbsp;|&nbsp; 2022 – Present</p>
-                <p>
-                    Lead Salesforce development across public health programs (COVAX, CCM, LTC), with a focus on
-                    OmniStudio, Apex, LWC, integrations and CI/CD. Responsible for end-to-end solution design,
-                    defect analysis, performance tuning, and alignment with OPS architecture, security and
-                    accessibility standards.
-                </p>
-            </div>
-
-            <div class="exp">
-                <h3>Salesforce Developer – Rogers Communications</h3>
-                <p class="period">Toronto, ON &nbsp;|&nbsp; 2020 – 2022</p>
-                <p>
-                    Delivered large-scale CRM and billing features using Apex, LWC, Vlocity components, and Copado
-                    pipelines. Implemented batch jobs for high-volume data processing, integrated Salesforce with
-                    external billing and reporting systems, and improved reliability and maintainability of existing code.
-                </p>
-            </div>
-
-            <div class="exp">
-                <h3>Salesforce Developer – NTT Data</h3>
-                <p class="period">India &nbsp;|&nbsp; 2018 – 2020</p>
-                <p>
-                    Developed custom objects, triggers, validation rules, workflows, and Lightning components
-                    for multiple client implementations. Ensured deployment-ready test coverage and collaborated
-                    with business and QA teams to refine requirements and resolve defects.
-                </p>
-            </div>
-
-            <div class="exp">
-                <h3>Salesforce Developer – Earlier Roles</h3>
-                <p class="period">India &nbsp;|&nbsp; 2016 – 2018</p>
-                <p>
-                    Focused on core Salesforce configuration, Apex, Visualforce, and security setup,
-                    building a strong foundation in CRM customization, data model design, and admin best practices.
-                </p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- CERTIFICATIONS -->
-    <section id="certs" class="section bg fade-in">
-        <h2 class="section-title">Certifications</h2>
-        <ul class="cert-list">
-            <li>✔ Salesforce Certified Platform Developer I</li>
-            <li>✔ Salesforce Certified Administrator</li>
-            <li>✔ Salesforce Certified JavaScript Developer I</li>
-            <li>✔ Salesforce Certified OmniStudio Developer</li>
-            <li>✔ Copado Fundamentals I</li>
-        </ul>
-    </section>
-
-<!-- CONTACT -->
-<section id="contact" class="section fade-in">
-    <h2 class="section-title">Contact</h2>
-
-    <p>Email: <strong>rohith.sfdc02@example.com</strong></p>
-
-    <p>
-        LinkedIn: 
-        <a href="https://www.linkedin.com/in/rohith-p-757951113/" 
-           target="_blank" 
-           style="color:#00a1e0; text-decoration:none;">
-           linkedin.com/in/rohith-p-757951113/
-        </a>
-    </p>
-
-   
+<aside class="sidebar">
+ <a class="logo" href="#home" aria-label="Rohith Puchula home">RP</a>
+ <nav aria-label="Portfolio sections"><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#certs">Certifications</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</aside>
+<main class="main">
+<section id="home" class="section hero fade-in">
+ <div class="hero-text">
+  <p class="eyebrow">TORONTO, ONTARIO · CANADA</p>
+  <h1>Rohith Puchula</h1>
+  <h2>Senior Salesforce Developer</h2>
+  <p class="specialties">Apex · LWC · Financial Services Cloud · OmniStudio · DevOps</p>
+  <p>Salesforce Certified Senior Developer with 10+ years of experience delivering secure, scalable enterprise solutions across financial services, telecommunications, healthcare and government.</p>
+  <a href="#projects" class="btn">Explore my work</a>
+  <a href="#contact" class="btn secondary">Contact me</a>
+ </div>
+ <div class="hero-img">
+  <div class="photo-fallback" aria-hidden="true">RP</div>
+  <img src="assets/img/rohith_linkedIn.jpeg" alt="Rohith Puchula" width="260" height="260">
+ </div>
 </section>
-
-
-    <footer>
-        <p>© 2025 Rohith — Salesforce Developer Portfolio</p>
-    </footer>
-
-</div>
-
-<script src="script.js"></script>
+<div class="cards metrics" aria-label="Career achievements"><div class="card metric"><strong>10+</strong><span>Years of Salesforce experience</span></div><div class="card metric"><strong>8</strong><span>Professional credentials</span></div><div class="card metric"><strong>1M+</strong><span>Contacts processed at Rogers</span></div><div class="card metric"><strong>100K+</strong><span>Community users created at Rogers</span></div><div class="card metric"><strong>~90%</strong><span>Manual dependency analysis effort reduced</span></div><div class="card metric"><strong>85%+</strong><span>Apex test coverage at NTT DATA</span></div></div>
+<section id="about" class="section fade-in"><h2 class="section-title">About Me</h2><p>I design, develop, integrate and support enterprise Salesforce applications. My recent work includes Financial Services Cloud modernization at RBC Wealth Management, public-sector healthcare platforms at the Ontario Ministry of Health, and high-volume CRM and billing automation at Rogers.</p><p>I specialize in Apex, Lightning Web Components, OmniStudio, Salesforce Flow, enterprise APIs, data migration, DevOps, technical design and production troubleshooting. I value secure, maintainable solutions, reliable releases and collaboration across technical and business teams.</p><p>Based in Toronto; interested in remote Salesforce development and consulting opportunities.</p></section><section id="skills" class="section fade-in"><h2 class="section-title">Technical Skills</h2><div class="cards"><article class="card"><h3>Core Salesforce</h3><p>Financial Services Cloud, Service Cloud, Sales Cloud, Experience Cloud, Public Sector Foundation. OWD, roles, profiles, permission sets and sharing rules.</p></article><article class="card"><h3>Development</h3><p>Apex classes and triggers, Batch, Queueable, Future and Scheduled Apex, LWC, Aura, Visualforce, SOQL/SOSL, unit testing, bulkification and governor limits.</p></article><article class="card"><h3>OmniStudio / Vlocity</h3><p>OmniScripts, Integration Procedures, DataRaptors / Data Mappers, FlexCards, managed package and standard runtime migration.</p></article><article class="card"><h3>Enterprise integrations</h3><p>REST/SOAP APIs, JSON/XML, OAuth 2.0, Named Credentials, Platform Events, MuleSoft collaboration, Genesys Cloud, AWS S3, AWS Pinpoint and Kafka.</p></article><article class="card"><h3>Automation</h3><p>Record-triggered, scheduled and screen Flows, complex business rules, approval processes and Workflow / Process Builder migration.</p></article><article class="card"><h3>DevOps &amp; release management</h3><p>Flosum DevOps, Flosum Backup, Copado, GitHub, GitLab, Salesforce CLI, feature branching, peer reviews, deployment validation and release governance.</p></article><article class="card"><h3>Data migration &amp; quality</h3><p>Python automation, Data Loader CLI, DataLoader.io, Workbench, Salesforce Inspector, ETL, mapping, transformation, duplicate handling and reconciliation.</p></article><article class="card"><h3>Architecture &amp; performance</h3><p>Metadata-driven trigger frameworks, reusable services, Scale Center, ApexGuru, debugging, governor limits, SOQL optimization, record locking and technical design.</p></article><article class="card"><h3>Security &amp; delivery</h3><p>CRUD/FLS, sharing, least-privilege access, AODA/WCAG accessibility, Agile/Scrum, documentation, Jira, Confluence, SonarQube and production support.</p></article><article class="card"><h3>Agentforce &amp; emerging technology</h3><p>Certified Agentforce Specialist; knowledge of AI agent architecture, actions and grounding. Data Cloud fundamentals.</p></article></div></section><section id="projects" class="section bg fade-in"><h2 class="section-title">Highlighted Work</h2><div class="cards"><article class="card project-card"><h3>Enterprise Salesforce modernization &amp; migration</h3><p class="period">RBC Wealth Management</p><p>Contributed to migration from Direct Investing to Wealth Management Cloud, including metadata, data transformation, relationship validation and reconciliation. Developed Python and Data Loader CLI utilities to support high-volume data movement.</p><div class="tags"><span class="tag">FSC</span><span class="tag">Python</span><span class="tag">Flosum</span></div></article><article class="card project-card"><h3>Metadata-driven trigger framework</h3><p class="period">RBC Wealth Management</p><p>Modernized legacy Apex triggers into a centralized, configurable framework to improve execution control, reuse and maintainability. Investigated governor-limit and performance risks.</p><div class="tags"><span class="tag">Apex</span><span class="tag">Custom Metadata</span><span class="tag">Architecture</span></div></article><article class="card project-card"><h3>Genesys Cloud contact center</h3><p class="period">RBC Wealth Management</p><p>Supported contact center migration, agent workflows, call authentication, screen-pop and case wrap-up troubleshooting.</p><div class="tags"><span class="tag">Genesys Cloud</span><span class="tag">LWC</span><span class="tag">Service Cloud</span></div></article><article class="card project-card"><h3>OmniStudio runtime migration</h3><p class="period">Ontario Ministry of Health</p><p>Developed Apex utilities to identify component references across OmniScripts, Integration Procedures, DataRaptors and FlexCards, reducing manual dependency analysis by approximately 90%.</p><div class="tags"><span class="tag">OmniStudio</span><span class="tag">Apex</span><span class="tag">GitLab</span></div></article><article class="card project-card"><h3>COVAX – Provincial vaccine management</h3><p class="period">Ontario Ministry of Health</p><p>Contributed to provincial vaccine management with eligibility, dose interval rules, appointment booking, inventory and dose administration. Investigated high-volume transaction and record-locking issues.</p><div class="tags"><span class="tag">Apex</span><span class="tag">Flow</span><span class="tag">Skedulo</span></div></article><article class="card project-card"><h3>CCM &amp; Long-Term Care</h3><p class="period">Ontario Ministry of Health</p><p>Supported case and contact management and long-term care applications, including business automation, Experience Cloud, security, accessibility and production incident investigation.</p><div class="tags"><span class="tag">Public Sector</span><span class="tag">Service Cloud</span><span class="tag">OmniStudio</span></div></article><article class="card project-card"><h3>High-volume contacts &amp; billing automation</h3><p class="period">Rogers Communications</p><p>Processed more than one million Contact records with Batch Apex and custom duplicate handling. Created over 100,000 community users and automated data ingestion from Windows Server using Python.</p><div class="tags"><span class="tag">Batch Apex</span><span class="tag">Python</span><span class="tag">Copado</span></div></article></div></section><section id="experience" class="section fade-in"><h2 class="section-title">Professional Experience</h2><div class="timeline"><article class="exp"><h3>RBC Wealth Management</h3><p class="role">Senior Salesforce Developer</p><p class="period">Toronto, Ontario | March 2026 – Present</p><p class="project-name">Direct Investing / Financial Services Cloud</p><ul><li>Developed and maintained enterprise Salesforce solutions using Apex, LWC, Aura, Flow, SOQL and custom metadata.</li><li>Modernized legacy Apex triggers into a metadata-driven framework and migrated Aura components to LWC.</li><li>Supported Genesys Cloud integration and investigated complex contact center and production issues.</li><li>Used Flosum DevOps for feature branches, merge requests, peer reviews, dependency analysis, Apex tests and controlled deployments; supported backup policies with Flosum Backup.</li><li>Used Scale Center, ApexGuru and debug logs to investigate resource consumption, performance and record-lock contention.</li><li>Supported org-to-org migration using Python and Data Loader CLI, including mapping, transformation, relationship validation and reconciliation.</li><li>Contributed to technical designs, release planning, security configuration, code reviews and documentation.</li></ul></article><article class="exp"><h3>Ontario Ministry of Health</h3><p class="role">Salesforce Developer</p><p class="period">Toronto, Ontario | April 2022 – March 2026</p><p class="project-name">COVAX, Case &amp; Contact Management (CCM), Long-Term Care (LTC)</p><ul><li>Delivered and supported Salesforce applications for provincial healthcare programs.</li><li>Implemented vaccine eligibility, dose intervals, appointment booking, inventory, vaccinators and dose administration.</li><li>Built OmniStudio components, Apex, LWC, Aura and complex Flows; automated OmniStudio dependency analysis.</li><li>Supported integrations using REST, OAuth 2.0, Named Credentials, MuleSoft and Skedulo.</li><li>Performed large-scale data remediation with Batch Apex and Data Loader and investigated production defects.</li><li>Supported GitLab-based deployments, technical design documentation, UAT and accessibility compliance (AODA, WCAG 2.1).</li></ul></article><article class="exp"><h3>Rogers Communications</h3><p class="role">Salesforce Developer</p><p class="period">Brampton, Ontario | February 2020 – April 2022</p><p class="project-name">Enterprise B2B Salesforce solutions</p><ul><li>Delivered Sales, Service and Experience Cloud functionality supporting sales, case management, customer portals and billing processes.</li><li>Developed Apex, Lightning, Visualforce and OmniStudio components and reusable utilities.</li><li>Created 100K+ community users and processed 1M+ Contacts using Batch Apex with custom duplicate handling.</li><li>Automated data loads from Windows Server using Python and Salesforce CLI; supported legacy migration and data cleanup.</li><li>Supported billing and case integrations, CPQ-related processes, Copado deployments and SonarQube code quality.</li></ul></article><article class="exp"><h3>NTT DATA</h3><p class="role">Salesforce Developer</p><p class="period">Halifax, Nova Scotia | January 2018 – February 2020</p><p class="project-name">Professional services</p><ul><li>Developed Apex controllers, triggers and SOQL/SOSL queries; wrote tests achieving 85%+ code coverage.</li><li>Configured objects, fields, validation rules, workflows, record types and layouts.</li><li>Created technical and functional documentation, reports and dashboards.</li></ul></article><article class="exp"><h3>Symantec Space</h3><p class="role">Salesforce Developer</p><p class="period">Hyderabad, India | February 2015 – January 2018</p><p class="project-name">Salesforce customization</p><ul><li>Developed Apex, triggers and Visualforce functionality and configured Salesforce objects, layouts and validation rules.</li><li>Implemented profiles, roles, permission sets and sharing rules.</li></ul></article></div></section><section id="certs" class="section bg fade-in"><h2 class="section-title">Certifications</h2><ul class="cert-list"><li>Salesforce Certified Platform Developer II</li><li>Salesforce Certified Platform Developer I</li><li>Salesforce Certified Agentforce Specialist</li><li>Salesforce Certified Administrator</li><li>Salesforce Certified JavaScript Developer</li><li>Salesforce Certified OmniStudio Developer</li><li>Flosum Certified Professional</li><li>Copado Fundamentals I</li></ul></section><section id="education" class="section fade-in"><h2 class="section-title">Education &amp; Credentials</h2><div class="cards"><article class="card"><h3>Bachelor’s Degree in Computer Science</h3><p>Jawaharlal Nehru Technological University, Hyderabad, India</p></article><article class="card"><h3>Government of Canada</h3><p>Reliability Status security screening — currently held</p></article></div></section><section id="contact" class="section fade-in"><h2 class="section-title">Contact</h2><p>Toronto, Ontario, Canada</p><p>Email: <a href="mailto:rohith.sfdc02@gmail.com">rohith.sfdc02@gmail.com</a></p><p><a href="https://www.linkedin.com/in/rohith-p-757951113/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a> · <a href="https://github.com/RohithSFDCom" target="_blank" rel="noopener noreferrer">GitHub profile</a></p></section><footer><p>© <span id="year">2026</span> Rohith Puchula — Salesforce Developer Portfolio</p></footer>
+</main>
 </body>
 </html>
